@@ -1,7 +1,7 @@
 [package]
 name = "esp32-rust-app"
 version = "0.1.0"
-authors = ["Lee <ar88plus@gmail.com>"]
+authors = ["Lee/Rustman"]
 edition = "2021"
 resolver = "2"
 rust-version = "1.77"
